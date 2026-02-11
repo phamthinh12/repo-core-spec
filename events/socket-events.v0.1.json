@@ -1,0 +1,26 @@
+{
+    "namespace": "/realtime",
+    "events": {
+        "credential.status_changed": {
+            "description": "Emitted when a credential status changes (pending->confirmed/revoked/failed).",
+            "payload": {
+                "credentialId": "uuid",
+                "credentialCode": "string",
+                "status": "PENDING|CONFIRMED|REVOKED|FAILED",
+                "txHash": "0x...|null",
+                "tokenId": "string|number|null",
+                "chainId": "number",
+                "updatedAt": "ISO-8601"
+            }
+        },
+        "job.mint.progress": {
+            "description": "Optional: progress updates for mint job (queued/sent/confirmed).",
+            "payload": {
+                "credentialId": "uuid",
+                "stage": "QUEUED|TX_SENT|CHAIN_CONFIRMED|FAILED",
+                "message": "string",
+                "updatedAt": "ISO-8601"
+            }
+        }
+    }
+}

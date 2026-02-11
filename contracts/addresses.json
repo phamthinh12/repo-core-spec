@@ -1,0 +1,17 @@
+{
+    "contracts": {
+        "CredentialSBT": {
+            "137": {
+                "name": "Polygon Mainnet",
+                "address": "0x0000000000000000000000000000000000000000",
+                "deployedAtBlock": 0
+            },
+            "80002": {
+                "name": "Polygon Amoy",
+                "address": "0x0000000000000000000000000000000000000000",
+                "deployedAtBlock": 0
+            }
+        }
+    },
+    "updatedAt": "2026-02-10T00:00:00.000Z"
+}
